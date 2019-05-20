@@ -44,7 +44,7 @@ Contamos con 2 preestablecidos que son necesarios para que el programa funcione:
 
 descuentos.txt
 
-https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_13.png
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_13.png)
 
 productos.txt
 
