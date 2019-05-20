@@ -37,3 +37,16 @@ Al finalizar compra podras introducir codigo o no, aqui un ejemplo con codigo de
 Si fallas al poner el codigo de descuento, te lo pediremos hasta que aciertes! Si no te acuerdas, una pistita...
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_12.png)
+
+## Ficheros
+
+Contamos con 2 preestablecidos que son necesarios para que el programa funcione:
+
+descuentos.txt
+
+https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_13.png
+
+productos.txt
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_11.png)
+
