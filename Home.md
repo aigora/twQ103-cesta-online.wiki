@@ -50,3 +50,10 @@ productos.txt
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_11.png)
 
+el fichero datos.txt se crea cuando alguien se registra:
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_14.png)
+
+Aquí podemos ver la cesta de un usuario en concreto, solo con guardar el identificador del producto es suficiente para saber el precio que le corresponde (a cada usuario se le creara una cesta propia con su nombre)
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_15.png)
