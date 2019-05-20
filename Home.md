@@ -22,3 +22,14 @@ Una vez iniciada la sesión, estarás dentro, verás el nuevo menú, y podrás c
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_5.png)
 
+Quieres ver tu cesta??? Adelante!! (en este caso le dimos a comprar poniendo el identificador 2 y 7)
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_6.png)
+
+Te ocurre como a pepe y aun no has comprado nada?
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_8.png)
+
+Al finalizar compra podras introducir codigo o no, aqui un ejemplo con codigo de descuento
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_7.png)
