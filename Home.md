@@ -33,3 +33,7 @@ Te ocurre como a pepe y aun no has comprado nada?
 Al finalizar compra podras introducir codigo o no, aqui un ejemplo con codigo de descuento
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_7.png)
+
+Si fallas al poner el codigo de descuento, te lo pediremos hasta que aciertes! Si no te acuerdas, una pistita...
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_12.png)
