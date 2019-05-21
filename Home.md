@@ -60,4 +60,4 @@ Aquí podemos ver la cesta de un usuario en concreto, solo con guardar el identi
 
 ### Diagrama de flujo
 
-![](https://github.com/aigora/twQ103-cesta-online/blob/master/Diagrama%20Cesta%20Online.pdf)
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/diagrama_flujo.png)
