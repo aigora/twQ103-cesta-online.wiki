@@ -30,7 +30,7 @@ Te ocurre como a pepe y aun no has comprado nada?
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_8.png)
 
-Al finalizar compra podras introducir codigo o no, aqui un ejemplo con codigo de descuento
+Al finalizar compra podras introducir codigo o no, aqui un ejemplo con codigo de descuento (en caso de no tener codigo de descuento y dar a no, directamente saldra el precio final)
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_7.png)
 
