@@ -1,4 +1,4 @@
-Bienvenidos a la famosa wiki de **CESTA ONLINE**, sí, es famosa gracias a que la visitas!!
+Bienvenidos a la famosa wiki de **CESTA ONLINE**, sí, es famosa!!, pero gracias a que la visitas!!
 
 # Guia de uso del programa
 
@@ -57,3 +57,7 @@ el fichero datos.txt se crea cuando alguien se registra:
 Aquí podemos ver la cesta de un usuario en concreto, solo con guardar el identificador del producto es suficiente para saber el precio que le corresponde (a cada usuario se le creara una cesta propia con su nombre)
 
 ![](https://github.com/aigora/twQ103-cesta-online/blob/master/Images/Screenshot_15.png)
+
+### Diagrama de flujo
+
+![](https://github.com/aigora/twQ103-cesta-online/blob/master/Diagrama%20Cesta%20Online.pdf)
